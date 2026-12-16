@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="298" viewBox="0 0 760 298" role="img">
+<rect width="760" height="298" rx="18" fill="#04122e"/>
+<text x="36" y="48" font-family="sans-serif" font-size="24" font-weight="bold" fill="#eff6ff">ARA 256 · custo por dia</text>
+<text x="36" y="76" font-family="sans-serif" font-size="14" fill="#93c5fd">Serra do Cipó (MG) · total R$ 2.440,00 · R$ 610,00 por pessoa</text>
+<text x="36" y="120" font-family="sans-serif" font-size="15" fill="#dbeafe">Dia 1</text>
+<rect x="110" y="104" width="450" height="18" rx="9" fill="#0c2d5e"/>
+<rect x="110" y="104" width="450.0" height="18" rx="9" fill="#fb923c"/>
+<text x="574" y="119" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffedd5">R$ 1.280,00</text>
+<text x="36" y="176" font-family="sans-serif" font-size="15" fill="#dbeafe">Dia 2</text>
+<rect x="110" y="160" width="450" height="18" rx="9" fill="#0c2d5e"/>
+<rect x="110" y="160" width="239.1" height="18" rx="9" fill="#fb923c"/>
+<text x="574" y="175" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffedd5">R$ 680,00</text>
+<text x="36" y="232" font-family="sans-serif" font-size="15" fill="#dbeafe">Dia 3</text>
+<rect x="110" y="216" width="450" height="18" rx="9" fill="#0c2d5e"/>
+<rect x="110" y="216" width="168.8" height="18" rx="9" fill="#fb923c"/>
+<text x="574" y="231" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffedd5">R$ 480,00</text>
+</svg>
